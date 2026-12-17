@@ -1,3 +1,17 @@
+# TicTacToe
+
+A classic Tic-Tac-Toe game built with JavaScript, with sound effects.
+
+## Run locally
+
+Open `index.html` in a browser to play.
+
+## Author
+
+Built by [Amna Khan](https://github.com/AmnaKhan1323) — [Portfolio](https://amnakhan1323.github.io/Portfolio/) · [LinkedIn](https://linkedin.com/in/amna-khan-38843b204)
+
+---
+
 # ⭕ Tic-Tac-Toe
 
 A classic two-player Tic-Tac-Toe game built with vanilla JavaScript, complete with sound effects and a win celebration animation.
